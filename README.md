@@ -1,19 +1,20 @@
 # 🛰️ GhostNet Sentinel v2.0
+
 > **High-Performance Infrastructure Monitoring & Real-Time Alert System.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Operational-brightgreen?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/Version-2.0.0-blue?style=for-the-badge" alt="Version">
-  <img src="https://img.shields.io/badge/Architecture-Microservices-orange?style=for-the-badge" alt="Architecture">
-  <img src="https://img.shields.io/badge/Maintained-Yes-cyan?style=for-the-badge" alt="Maintained">
-</p>
+![Status](https://img.shields.io/badge/Status-Operational-brightgreen?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-2.0.0-blue?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Architecture-Microservices-orange?style=for-the-badge)
+![Maintained](https://img.shields.io/badge/Maintained-Yes-cyan?style=for-the-badge)
 
 ---
 
 ## ⚡ Overview
+
 **GhostNet Sentinel** is a professional-grade monitoring suite designed for high-availability infrastructure. Built with a microservices mindset, it leverages **Docker** to provide a seamless, isolated, and scalable monitoring experience.
 
 ### 🎭 Why GhostNet?
+
 In a world where downtime costs reputation, GhostNet keeps you ahead. With its **Terminal UI Dashboard** and **Elite Discord Integration**, you'll catch failures before they catch you.
 
 ---
@@ -31,19 +32,21 @@ In a world where downtime costs reputation, GhostNet keeps you ahead. With its *
 ## 📸 System Preview
 
 ### 🖥️ Monitoring Dashboard
-> *Real-time metrics and connectivity status visualized in terminal.*
-<!-- [EKRAN_GORUNTUSU_LINKI] -->
+*Real-time metrics and connectivity status visualized in terminal.*
+
+![Dashboard](https://github.com/user-attachments/assets/94727d76-5bfc-4658-9610-8c572a2b08e1)
 
 ### 💬 Discord Incident Reports
-> *Automated recovery and failure alerts with technical trace IDs.*
-<!-- [EKRAN_GORUNTUSU_LINKI] -->
+*Automated recovery and failure alerts with technical trace IDs.*
+
+![Discord Alerts](https://github.com/user-attachments/assets/92593045-493c-4e6c-a101-22638ee76bf1)
 
 ---
 
 ## 🛠️ Tech Stack
 
 | Technology | Usage |
-| :--- | :--- |
+| --- | --- |
 | **Node.js** | Core Execution Engine |
 | **Docker** | Containerization & Orchestration |
 | **Axios** | Network Request Interceptor |
@@ -52,40 +55,44 @@ In a world where downtime costs reputation, GhostNet keeps you ahead. With its *
 
 ---
 
-## 🚀 Installation
+## 🚀 Quick Deployment
 
-Follow these steps to get the project up and running:
+### 1. Requirements
 
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/carlsberk/GhostNet-Sentinel.git
-   cd GhostNet-Sentinel
-   ```
+- Docker & Docker Compose
+- A Discord Webhook URL
 
-2. **Create Logs Directory:**
-   ```bash
-   mkdir logs
-   ```
+### 2. Installation
 
-3. **Run with Docker:**
-   ```bash
-   docker-compose up -d
-   ```
+```bash
+git clone https://github.com/codcreater1/GhostNet-Sentinel.git
+cd GhostNet-Sentinel
+```
 
-4. **View the Dashboard:**
-   ```bash
-   docker attach ghostnet_dashboard
-   ```
+### 4. Run
 
-   ---
+```bash
+docker-compose up -d
+```
 
-👨‍💻 Author
-Murat Can Nergiz
+Dashboard will be available at `http://localhost:PORT` (check `docker-compose.yml` for the exposed port).
 
+---
+
+## 📁 Project Structure
+
+
+---
+
+## 👨‍💻 Author
+
+**Murat Can Nergiz**
 Computer Engineering Student & Junior Full-Stack Developer
 
-<p align="left">
-<a href="https://www.google.com/search?q=https://github.com/codcreater1"><img src="https://www.google.com/search?q=https://img.shields.io/badge/GitHub-100000%3Fstyle%3Dfor-the-badge%26logo%3Dgithub%26logoColor%3Dwhite" /></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codcreater1)
 
 <p align="center">Made with ❤️ for the DevOps community.</p>
+
+### 3. Configuration
+
+Create a `.env` file in the root directory:
